@@ -1,0 +1,24 @@
+{
+    "name": "agentic-system",
+    "version": "1.0.0",
+    "description": "Agentic backend that builds a research knowledge graph for Gaussian Splatting papers.",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "dev": "ts-node src/index.ts"
+    },
+    "dependencies": {
+        "@types/uuid": "^10.0.0",
+        "dotenv": "^16.4.0",
+        "pg": "^8.16.3",
+        "uuid": "^9.0.1",
+        "zod": "^3.23.0"
+    },
+    "devDependencies": {
+        "@types/node": "^22.0.0",
+        "@types/pg": "^8.15.6",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.6.0"
+    }
+}
